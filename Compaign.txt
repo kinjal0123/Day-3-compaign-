@@ -1,0 +1,20 @@
+Today’s Task Summary – Amazon Ads Fundamentals
+
+Today, I learned the basic structure of Amazon Ads, which follows the hierarchy Campaign → Ad Group → Keywords/Ads.
+
+I understood the concept of an Ad Group, which is used to organize similar products, ads, and keywords within a campaign.
+
+I learned how search term matching works in Amazon Ads. For example, if the product is “Doppler 400-count Cotton Sheets,” the ad may be shown for closely related search terms such as “cotton sheets” or “400-count sheets.”
+
+I studied Negative Keyword Targeting, which helps prevent ads from appearing on irrelevant search terms and reduces unnecessary ad spend.
+
+I learned the difference between Negative Exact and Negative Phrase keywords:
+
+Negative Exact: Blocks the ad only when the search term exactly matches the negative keyword.
+
+Negative Phrase: Blocks the ad when the phrase appears in the same order within the search term, even if additional words are included before or after it.
+
+I also explored some reference links and videos shared for better understanding. These helped me reinforce concepts like campaign optimization, keyword strategy, and how to control ad spend effectively.
+
+Overall:
+Today’s work helped me understand the core concepts of Amazon Ads, including ad group structuring, search relevance, and negative keyword strategies, with the support of reference materials and instructional videos, which are important for campaign optimization and budget control.
